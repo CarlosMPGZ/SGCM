@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="SGCM.Api/SGCM.Api.csproj" />
+  <Project Path="SGCM.Application/SGCM.Application.csproj" />
+  <Project Path="SGCM.Desktop/SGCM.Desktop.csproj" />
+  <Project Path="SGCM.Domain/SGCM.Domain.csproj" />
+  <Project Path="SGCM.Infrastructure/SGCM.Infrastructure.csproj" />
+  <Project Path="SGCM.Persistence/SGCM.Persistence.csproj" />
+</Solution>
